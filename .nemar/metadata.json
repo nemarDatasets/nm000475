@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "s500-generic-44: Crossmodal face-name person-identity frequency tagging, SEEG of the left ventral temporal cortex (Volfart et al., 2020) (derivative)",
-  "description": "Stereo-EEG recordings from the left ventral temporal cortex of three epilepsy patients with usable data, collected during a crossmodal frequency-tagging paradigm. Faces and written names of a famous identity were presented at 4 Hz, with a different identity inserted every 7th item (0.571 Hz). Face-only and name-only control conditions were also included. This is a derivative of the authors' Letswave-processed files: 30 Hz low-pass filtered and cut into sequences, repackaged in BIDS.",
-  "methods_description": "SEEG was recorded from patients with refractory epilepsy at the University Hospital of Nancy during fast periodic visual stimulation of faces and names. The authors imported the Micromed recordings into Letswave 5, applied a 4th-order Butterworth low-pass filter at 30 Hz, and cut sequences from 2 s after onset to about 61 s. Sequences from each condition were merged and then repackaged in BrainVision format with Talairach electrode coordinates.",
+  "description": "A derivative SEEG dataset from patients with refractory epilepsy, recorded in the left ventral temporal cortex during crossmodal frequency-tagging. Faces and written names of a famous identity were presented at 4 Hz, with a different identity inserted every 7th item (0.571 Hz). Face-only and name-only control conditions were also included. The data are the authors' low-pass filtered Letswave sequences, repackaged in BIDS for the three participants with non-empty data (P03, P06, P07).",
+  "methods_description": "Intracerebral SEEG was recorded with Micromed systems and imported into Letswave 5, low-pass filtered at 30 Hz (Butterworth order 4), and cut into sequences starting 2 s after onset (30471 bins). Sequences of each condition (FaceName, FaceOnly, NameOnly) were merged into one file. They were repackaged as BrainVision with Talairach electrode coordinates.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,22 +22,24 @@
       "term": "SEEG"
     },
     {
+      "term": "intracerebral recordings"
+    },
+    {
+      "term": "frequency tagging"
+    },
+    {
       "term": "face perception"
     },
     {
       "term": "person identity"
     },
     {
-      "term": "frequency tagging"
-    },
-    {
       "term": "ventral temporal cortex"
     },
     {
-      "term": "crossmodal"
-    },
-    {
-      "term": "intracerebral recordings"
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     }
   ],
   "related_identifiers": [
@@ -81,8 +83,7 @@
     ".txt",
     ".vhdr",
     ".vmrk",
-    ".xlsx",
-    ".yml"
+    ".xlsx"
   ],
-  "source_hash": "47495c92e25b04b4fdad3fd226a2357d889a4e89322c34a73b9cb5f8094c716b"
+  "source_hash": "3310bec25f9774e5b425c8de093583052419605dba4a4b67494fc1549346ae59"
 }
